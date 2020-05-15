@@ -1,1 +1,4 @@
 
+PASSO 1:
+
+A dupla escolheu continuar com o dataframe utilizados nas aulas anteriores (campeonato brasileiro 2009-2018), onde o mesmo ocorre uma certa confusão
