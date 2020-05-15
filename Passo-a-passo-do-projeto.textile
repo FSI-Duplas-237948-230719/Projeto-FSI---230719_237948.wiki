@@ -5,19 +5,19 @@ A dupla escolheu continuar com o dataframe utilizados nas aulas anteriores (camp
 PASSO 2:
 Após importar o dataframe, removemos as 4 últimas colunas do mesmo,  no caso eram valores "Undefined" e que não existiam no dataframe em si.
 
-PASSO 4: 
+PASSO 3: 
 Adiconamos uma coluna coluna "Pontos", onde é mostrado a pontuação do time na temporada, além de uma coluna booleana(True-False) chamada "Libertadores", onde os estão com true os times os quais se classificaram para o mesmo. Libertadores será utilizada como target.
 
-PASSO 5:
+PASSO 4:
 Foi escolhido o modelo de aprendizagem(Supervisionado por Regressão) e os hiperparâmetros e instanciação.
 HIPERPARÂMETROS: "Pontos", "Estrangeiros" e "Valor_total".
 TARGET ARRAY: "Libertadores".
 
-PASSO 6:
+PASSO 5:
 Separação e ajuste do banco de dados, além da predição em dados novos.
 
-PASSO 7: 
+PASSO 6: 
 Teste de acurácia(acurracy_score) : 0.84.
 
-Passo 8:
+Passo 7:
 Criação da Matriz de confusão(confusion_matrix).
