@@ -3,4 +3,21 @@ PASSO 1:
 A dupla escolheu continuar com o dataframe utilizados nas aulas anteriores (campeonato brasileiro 2009-2018), onde o mesmo ocorre uma certa confusão, no caso os anos referentes são "X-1", isso ocorre pois o site base do dataframe é europeu, onde o calendário do esporte segue o padrão de um ano anterior("x-x+1"), por isso a confusão.
 
 PASSO 2:
-Após importar o dataframe, removemos as 3 últimas colunas do mesmo,  no caso eram valores "Undefined" e que não existiam no dataframe em si.
+Após importar o dataframe, removemos as 4 últimas colunas do mesmo,  no caso eram valores "Undefined" e que não existiam no dataframe em si.
+
+PASSO 4: 
+Adiconamos uma coluna coluna "Pontos", onde é mostrado a pontuação do time na temporada, além de uma coluna booleana(True-False) chamada "Libertadores", onde os estão com true os times os quais se classificaram para o mesmo. Libertadores será utilizada como target.
+
+PASSO 5:
+Foi escolhido o modelo de aprendizagem(Supervisionado por Regressão) e os hiperparâmetros e instanciação.
+HIPERPARÂMETROS: "Pontos", "Estrangeiros" e "Valor_total".
+TARGET ARRAY: "Libertadores".
+
+PASSO 6:
+Separação e ajuste do banco de dados, além da predição em dados novos.
+
+PASSO 7: 
+Teste de acurácia(acurracy_score) : 0.84.
+
+Passo 8:
+Criação da Matriz de confusão(confusion_matrix).
