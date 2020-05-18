@@ -8,4 +8,4 @@ https://www.kaggle.com/andreifnmg/campeonato-braileiro-20092018
 (Site base dos dados): https://www.transfermarkt.com.br/
 
 Link do projeto:
-https://drive.google.com/open?id=1lpSKKQBdZ9-14HfXMwxdOVFhW89LXNSc
+https://colab.research.google.com/drive/1lpSKKQBdZ9-14HfXMwxdOVFhW89LXNSc
