@@ -7,6 +7,7 @@ Após importar o dataframe, removemos as 4 últimas colunas do mesmo,  no caso e
 
 PASSO 3: 
 Adiconamos uma coluna coluna "Pontos", onde é mostrado a pontuação do time na temporada, além de uma coluna booleana(True-False) chamada "Libertadores", onde os estão com true os times os quais se classificaram para o mesmo. Libertadores será utilizada como target.
+** A partir de 2016, ao invés do "top 4" ir para libertadores, passou a classificarem também o 5 e 6 colocados ("top 6").
 
 PASSO 4:
 Foi escolhido o modelo de aprendizagem(Supervisionado por Regressão) e os hiperparâmetros e instanciação.
@@ -17,10 +18,10 @@ PASSO 5:
 Separação e ajuste do banco de dados, além da predição em dados novos.
 
 PASSO 6: 
-Teste de acurácia(acurracy_score) : 0.84.
+Teste de acurácia(acurracy_score) : 0.80.
 
 Passo 7:
 Criação da Matriz de confusão(confusion_matrix).
 
 EXTRA:
-Foi feito também um teste por regressão logística(classificação) e uma matriz de confusão por decision tree para comparação com o modelo de Bayes.
+Foi feito também um teste por regressão logística(classificação) e uma matriz de confusão por decision tree para comparação com o modelo de Bayes.(acurácia: 0.84).
