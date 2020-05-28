@@ -21,3 +21,6 @@ Teste de acurácia(acurracy_score) : 0.84.
 
 Passo 7:
 Criação da Matriz de confusão(confusion_matrix).
+
+EXTRA:
+Foi feito também um teste por Decision tree para comparação com o modelo de Bayes.
